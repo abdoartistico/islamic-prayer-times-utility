@@ -1,0 +1,29 @@
+{
+    "name": "islamic-prayer-times-utility",
+    "version": "1.0.0",
+    "description": "High-precision Islamic prayer times and Hijri date conversion utility for TypeScript. Powering IslamicHotspot.com.",
+    "main": "dist/index.js",
+    "types": "dist/index.d.ts",
+    "scripts": {
+        "build": "tsc",
+        "prepublishOnly": "npm run build"
+    },
+    "keywords": [
+        "prayer-times",
+        "adhan",
+        "hijri",
+        "islamic-calendar",
+        "qibla",
+        "typescript",
+        "islamichotspot"
+    ],
+    "author": "IslamicHotspot",
+    "license": "MIT",
+    "peerDependencies": {
+        "adhan": "^4.4.3",
+        "hijri-converter": "^1.1.1"
+    },
+    "devDependencies": {
+        "typescript": "^5.0.0"
+    }
+}
