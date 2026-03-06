@@ -83,7 +83,7 @@ console.log(moroccoHijri.formatted);
 
 ## Why We Open-Sourced This
 
-When building **[Islamic Hotspot](https://islamichotspot.com)** to serve automated localized prayer timings globally, we realized that simply using robust libraries like `adhan.js` wasn't enough. We had to build extensive logic over it to map *where* a user was to *how* they pray. 
+When building **[Islamic Hotspot](https://islamichotspot.com/en)** to serve automated localized prayer timings globally, we realized that simply using robust libraries like `adhan.js` wasn't enough. We had to build extensive logic over it to map *where* a user was to *how* they pray. 
 
 By open-sourcing our exact internal utility wrapper, we hope to save other developers weeks of mapping calculation methods, Madhabs, and localized Hijri variances.
 
@@ -92,4 +92,4 @@ By open-sourcing our exact internal utility wrapper, we hope to save other devel
 Pull requests are welcome! If your country recently changed its standardized calculation method or you notice a discrepancy, please open an issue or submit a PR.
 
 ---
-*Created and maintained by the engineering team at [IslamicHotspot.com](https://islamichotspot.com).*
+*Created and maintained by the engineering team at [IslamicHotspot.com](https://islamichotspot.com/en).*
