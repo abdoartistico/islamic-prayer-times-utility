@@ -1,8 +1,5 @@
 # High-Precision Islamic Prayer Times & Hijri Converter (TypeScript)
 
-![NPM Version](https://img.shields.io/npm/v/islamic-prayer-times-utility)
-![License](https://img.shields.io/npm/l/islamic-prayer-times-utility)
-
 This is the core celestial calculation engine extracted directly from the infrastructure of **[Islamic Hotspot - The Global Prayer Times Platform](https://islamichotspot.com)**.
 
 This utility is designed for developers who need hyper-accurate Islamic prayer times calculation and Gregorian-to-Hijri date conversions, specifically tuned with geographically accurate adjustments for over 100+ countries. 
